@@ -13,7 +13,7 @@ To do this, edit _app/etc/env.php_ and add `'driver_options' => [1001 => 1]` bel
     'initStatements' => 'SET NAMES utf8;',
     'active' => '1',
 
-Please make sure to backup _app/etc/env.php_ prior to doing this as it is critical to Magento's operation. The resulting block should look something like:
+**Please make sure to backup _app/etc/env.php_ prior to doing this as it is critical to Magento's operation**. The resulting block should look something like:
 
     'db' => [
         'table_prefix' => '',
