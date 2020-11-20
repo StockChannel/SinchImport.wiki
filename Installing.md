@@ -31,3 +31,6 @@ To do this, edit _app/etc/env.php_ and add `'driver_options' => [1001 => 1]` bel
             ]
         ]
     ],
+
+
+**If installing an import version 3.0.0 or above, and you are using MSI functionality, you need to navigate to _Stores -> Stocks -> "Sinch"_, and under the "_Sales Channels_" section, select which websites you want the stock assigned to**
